@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi! I'm Guneet 👋
 
-<!--
-**guneetmac/guneetmac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Product Manager | Platform Enthusiast | Builder
 
-Here are some ideas to get you started:
+I am a Product Manager based in San Francisco dedicated to building products that bridge the gap between complex infrastructure and seamless user experiences. I believe the best products aren't just built; they are evolved through continuous conversation, data-driven hypotheses, and a deep empathy for the end user.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I’m expanding my technical toolkit by building hands-on projects to better understand the "how" behind the "what."
+
+---
+
+### 🧠 Product Philosophy
+
+* **Scientist Mindset:** I start with a hypothesis and try to prove myself wrong. Seeking failure early is the fastest way to build conviction in a long-term strategy.
+* **The Delicate Dance:** Great product work is a balance between business goals, user feedback, and technical feasibility. I thrive in that intersection.
+* **From Crawling to Running:** Whether it's a new feature or a startup, I enjoy the journey of taking early prototypes and scaling them into robust, "comfortable walking" products that eventually run.
+
+---
+
+### 🛠️ What I’m Building & Learning
+
+* **AI-Augmented Prototyping:** I'm currently exploring the frontier of "Vibe Coding"—using LLMs and generative AI to rapidly move from product requirement documents (PRDs) to functional prototypes.
+* **The Modern Stack:** I am experimenting with tools like **v0.dev**, **Bolt.new**, and **Cursor** to build and iterate on web apps, focusing on how AI can collapse the distance between a product vision and a working MVP.
+* **Technical Foundation:** While I leverage AI to accelerate my builds, I am simultaneously deepening my understanding of the underlying logic in **[e.g., React or Python]** to ensure I can manage technical debt and scale effectively.
+* **Platform Logic:** I’m particularly interested in how AI-integrated workflows can be standardized across product teams to increase shipping velocity.
+---
+
+
+---
+
+### 📫 Let's Connect
+
+* **LinkedIn:** [https://www.linkedin.com/in/guneet-mac/]
+* **Email:** [guneetmac@gmail.com]
+
+
+---
+
+<p align="center">
+  <i>"All great products are a result of effort that starts with a conversation."</i>
+</p>
