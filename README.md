@@ -24,6 +24,13 @@ Currently, I’m expanding my technical toolkit by building hands-on projects to
 * **Platform Logic:** I’m particularly interested in how AI-integrated workflows can be standardized across product teams to increase shipping velocity.
 ---
 
+### 📜 Project Showcase
+* 🍼 Toddler Chef: The 15-Minute Survival Tool
+* A rapid prototype designed to solve "Recipe Fatigue" for busy parents.
+* The Problem: High-friction discovery on social media. I have 100+ saved Instagram recipes, but no way to filter them by "time-to-table" or "ingredients on hand" during the 15-minute window before my toddler gets hangry.
+* The Solution: A web application that parses social media URLs using LLMs to extract structured data (ingredients, prep time, nutritional focus) and categorizes them for instant retrieval.
+* Status: 🏗️ In Development (MVP phase)
+* Tech Stack: v0.dev for UI, Bolt.new for full-stack scaffolding, and AI-driven parsing logic.
 
 ---
 
